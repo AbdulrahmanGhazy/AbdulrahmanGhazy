@@ -19,7 +19,6 @@
 - 🎓 **Computer Science Student** focused on strong engineering fundamentals and clean code
 - 🧠 Passionate about **Problem Solving**, **Data Structures**, **Algorithms**, and **Object-Oriented Programming**
 - ⚙️ Building backend applications, APIs, and optimization systems using **C# / .NET**, **C++**, **Python**, and **SQL / T-SQL**
-- 📚 Documenting my core CS learning journey in [CS-Roadmap](https://github.com/AbdulrahmanGhazy/CS-Roadmap)
 - 🤝 Open to collaborating on backend, algorithmic, and software engineering projects
 
 ---
