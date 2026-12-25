@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Abdulrahman Ghazy 👋
+# Hi, I'm Abdulrahman Ghazy 
 
 **Computer Science Student • Problem Solver • Backend & Systems Developer**
 
